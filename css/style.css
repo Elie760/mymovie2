@@ -1,0 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Decol&family=Klee+One&family=Zen+Kurenaido&display=swap');
+
+body {
+    text-align: center;
+    background-color: azure;
+}
+
+h1 {
+    font-family: "Zen Kurenaido", sans-serif;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+}
